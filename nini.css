@@ -1,0 +1,972 @@
+body{
+    background-color:#0f171e ;
+    width: 100%;
+}
+.primevideoimglogo{
+    width: 80px;
+    height: 15.5px;
+    padding: 30px 25px;
+    cursor: pointer;
+}
+.primevideo_dropdown{
+    display: none;
+}
+/* *{
+    outline: 1px solid red;
+} */
+.primevideolist1{
+    margin-left: -40px;
+}
+.primevideolist1 li{
+    list-style-type: none;
+    color: rgb(255, 255, 255);
+    float: left;
+    margin:  17px 25px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    font-weight: 500;
+    overflow-wrap: break-word;
+    white-space-collapse: collapse;
+}
+.primevideolist1 .primevideoli1{
+    border: 1px solid rgb(0, 5, 13);
+    border-radius: 8px;
+    margin: 6px 8.7px;
+    background: linear-gradient(180deg,
+     rgba(255, 255, 255, 0.8) 0%, 
+     rgba(255, 255, 255, 0.05) 40%,
+     rgba(0, 0, 0, 0.2));
+     box-shadow: 0px -7px 10px rgba(174, 174, 174, 0.2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40.7125px;
+    height: 38px;
+    width: 70px;
+    
+}
+.primevideolist1 .primevideoli1:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-bottom-color: rgb(0, 5, 13);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    width: 40.7125px;
+    height: 38px;
+    width: 70px;
+    margin: 7px 8.7px;
+    margin-top: 5px;
+}
+.primevideolist1 .primevideoli2:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-bottom-color: rgb(0, 5, 13);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    letter-spacing: 0.49px;
+    width: 40.7125px;
+    height: 38px;
+    width: 80px;
+    margin: 7px 7.2px;
+}
+.primevideolist1 .primevideoli3:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-bottom-color: rgb(0, 5, 13);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    letter-spacing: 0.49px;
+    width: 40.7125px;
+    height: 38px;
+    width: 95px;
+    margin: 7px 9.5px;
+}
+.primevideolist1 .primevideoli4:hover{
+    background-color: rgba(255, 255, 255, 0.9);
+    border-bottom-color: rgb(0, 5, 13);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    letter-spacing: 0.49px;
+    width: 40.7125px;
+    height: 38px;
+    width: 85px;
+    margin: 7px 4px;
+}
+
+.primevideotopleft{
+    display: flex;
+    margin-left: 18px;
+}
+.primevideosearchimg{
+    width: 23px;
+    height: 23px;
+    margin: 30px 20px;
+    cursor: pointer;
+}
+.primevideouserimg{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: 25px 10px;
+    cursor: pointer;
+}
+.primevideotop{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1001;
+    position: relative;
+}
+.primevideotopright{
+    margin-right: 30px;
+}
+.primevideoprime{
+    width: 58.65px;
+    max-height: 100%;
+    padding: 30px 18px;
+    z-index: 500;
+    margin-left: 18px;
+}
+.primevideobeastgames{
+    max-width: 100%;
+    max-height: 140px;
+    margin-left: 37px;
+    margin-top: -20px;
+    z-index: 1;
+}
+.primevideotext1{
+    font-size: 14px;
+    color:rgb(55, 241, 163) ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    margin-left: 37px;
+}
+.primevideotext2{
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin-top: 1px;
+}
+.primevideotext3{
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin-top: -5px;
+
+}
+.primevideotext2box{
+    width: 260px;
+    height: 60px;
+    border-radius: 8px;
+    padding-top: 8px;
+    padding-left: 18px;
+    background-color:rgba(255, 255, 255, 0.2) ;
+    margin-left: 18px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.primevideotext2box:hover{
+    background-color: white;
+    .primevideotext2, .primevideotext3{
+        color: black;
+    }
+    transition: 0.3s ease;
+}
+.primevideo_textandicons{
+    display: flex;
+    margin-left: 18px;
+}
+.primevideo_plusicon{
+    width: 30px;
+    max-height: 100%;
+    margin-top: 10px;
+    margin-left: 10px;
+    transition: 0.3s ease;
+}
+.primevideo_plusborder{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2) ;
+    margin-left: 15px;
+    margin-top: 35px;
+    cursor: pointer;
+}
+.primevideo_plusicon_black{
+    position: relative;
+    width: 35px;
+    height: 35px;
+    opacity: 0;
+    margin-left: -44px;
+}
+.primevideo_plusicon:hover + .primevideo_plusicon_black{
+    opacity: 1;
+     margin-top: 45px;
+}
+.primevideo_plusborder:hover{
+    background-color:rgba(255, 255, 255, 0.9) ;
+    width: 55px;
+    height: 55px;
+    .primevideo_plusicon{
+        opacity: 0;
+    }
+    margin-left: 12px;
+    transition: 0.3s ease;
+}
+.primevideo_detailicon{
+    width: 30px;
+    max-height: 100%;
+    margin-top: 10px;
+    margin-left: 10px;
+    transition: 0.3s ease;
+}
+.primevideo_detailborder{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2) ;
+    margin-left: 25px;
+    margin-top: 35px;
+    cursor: pointer;
+}
+.primevideo_detailicon_black{
+    position: relative;
+    width: 35px;
+    height: 35px;
+    opacity: 0;
+    margin-left: -44px;
+}
+.primevideo_detailicon:hover + .primevideo_detailicon_black{
+    opacity: 1;
+     margin-top: 45px;
+}
+.primevideo_detailborder:hover{
+    background-color:rgba(255, 255, 255, 0.9) ;
+    width: 55px;
+    height: 55px;
+    .primevideo_detailicon{
+        opacity: 0;
+    }
+    margin-left: 25px;
+    transition: 0.3s ease;
+}
+.primevideobag{
+    width: 17px;
+    height: 17px;
+    margin-top: 9px;
+    margin-left: 37px;
+    position: relative;
+}
+.primevideotext4{
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    margin-left: 5px;
+}
+.primevideosteal{
+    width: 1500px;
+    height: auto;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 1;
+    mask-image: radial-gradient(circle at top,
+    black 5%,
+     transparent 100%);
+}
+.upperleft{
+    position: relative;
+    z-index: 1000;
+}
+.primevidejoinprime{
+    display: flex;
+}
+.primevidetext5one{
+    margin-left: 25px;
+    margin-top: 50px;
+}
+.primevidetext5{
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin-left: 18px;
+    margin-top: 50px;
+}
+.primevideotext5s{
+    display: flex;
+    gap: 1em;
+    margin-top: -380px;
+    margin-left: 18px;
+}
+.primevideofilmimg{
+    position: relative;
+    width: 210px;
+    height: 118.125px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: -160px;
+    transition: 0.2s ease;
+    z-index: 1;
+}
+.primevideofilmimg1{
+    position: relative;
+    width: 210px;
+    height: 118.125px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 18px;
+   transition: 0.2s ease;
+}
+ .primevideofilmimg:hover{
+    width: 380px;
+    height: 220px;
+    border-radius: 8px;
+    margin-top: -8px;
+    z-index: 1000;
+    margin-left: -220px;
+    transform: scale(1.0);
+ }
+ .primevideofilm1:hover{
+    z-index: 100;
+ }
+.primevideofilm1{
+    position: relative;
+    z-index: 1;
+    margin-left: 18px;
+}
+.primevideofilmimg:hover + .primevideofilminside{
+    opacity: 1;
+    margin-left: -220px; 
+}
+ .primevideofilmimg1:hover{
+    position: relative;
+    width: 380px;
+    height: 220px;
+    border-radius: 8px;
+    margin-top: -8px;
+    z-index: 1000;
+    transform: scale(1.0);
+ }
+.primevideofilmimg1:hover + .primevideofilminside1{
+    opacity: 1; 
+}
+.primevideofilminside{
+    position: relative;
+    opacity: 0;
+    margin-left: -160px;
+    width: 380px;
+    border-radius: 8px;
+    max-height: 100%;
+    background-color: rgb(0, 0, 0);
+    margin-top: -10px;
+}
+.primevideofilminside1{
+    position: relative;
+    width: 380px;
+    border-radius: 8px;
+    max-height: 100%;
+    background-color: rgb(0, 0, 0);
+    opacity: 0;
+    margin-left: 18px;
+    margin-top: -10px;
+    z-index: 100;
+}
+.primevideohead{
+    font-size: 18;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    margin-left: 30px;
+    width: 350px;
+    margin-top: 5px;
+}
+.primevideotextgreen{
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(55, 241, 163);
+    margin-left: 30px;
+    margin-top: -5px;
+    width: 330px;
+}
+.primevideobagandtext{
+    display: flex;
+    gap: 1em;
+}
+.primevideobag2{
+    width: 17px;
+    height: 17px;
+    padding: 0px 30px;
+}
+.primevideotext6{
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    margin-top: 1px;
+    margin-left: -20px;
+}
+.primevideoepisode{
+    font-size: 16px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    padding: 2px 6px;
+}
+.primevideonewepisode{
+    width: 130px;
+    height: 25px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-left: 30px;
+
+}
+.primevideoseasonage{
+    display: flex;
+    gap: 1em;
+}
+.primevideotext7{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    color:rgba(255, 255, 255, 0.2) ;
+    margin-left: 30px;
+}
+.primevideoage{
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 0.5px;
+    margin-left: 5px;
+}
+.primevideoageborder{
+    width: 40px;
+    height: 23px;
+    border-radius: 3px;
+    background-color:rgba(255, 255, 255, 0.2) ;
+    margin-top: 12px;
+}
+.primevideotext8{
+    font-size: 20px;
+    margin-left: 30px;
+    width: 320px;
+    color: rgb(255, 255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+}
+.primevideonewepisode1{
+    width: 100px;
+    height: 25px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-left: 30px;
+}
+.primevideonewepisode3{
+    width: 110px;
+    height: 25px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-left: 30px;
+}
+.primevideoageborder1{
+    width: 70px;
+    height: 23px;
+    border-radius: 3px;
+    background-color:rgba(255, 255, 255, 0.2) ;
+    margin-top: 12px;
+}
+.primevideoageborder2{
+    width: 22px;
+    height: 23px;
+    border-radius: 3px;
+    background-color:rgba(255, 255, 255, 0.2) ;
+    margin-top: 12px;
+
+}
+.primevideonewepisode2{
+    width: 70px;
+    height: 25px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    margin-left: 30px;
+}
+#primevideo_10films{
+    display: flex;
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+#primevideo_10films2{
+    display: flex;
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+#primevideo_10films3{
+    display: flex;
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+#primevideo_10films4{
+    display: flex;
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+.leftarrowtoslide{
+    position: absolute;
+    z-index: 1000;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    left: 0;
+    border: none;
+    cursor: pointer;
+}
+.rightarrowtoslide{
+    position: absolute;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    right: 0;
+    border: none;
+    cursor: pointer;
+     z-index: 1000;
+}
+
+.leftarrowtoslide2{
+    position: absolute;
+    z-index: 1000;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    left: 0;
+    border: none;
+    cursor: pointer;
+}
+.rightarrowtoslide2{
+    position: absolute;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    right: 0;
+    border: none;
+    cursor: pointer;
+     z-index: 1000;
+}
+.leftarrowtoslide3{
+    position: absolute;
+    z-index: 1000;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    left: 0;
+    border: none;
+    cursor: pointer;
+}
+.rightarrowtoslide3{
+    position: absolute;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    right: 0;
+    border: none;
+    cursor: pointer;
+     z-index: 1000;
+}
+.primevidetext9{
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin-left: 18px;
+    margin-top: 50px;
+}
+.primevideotext9s{
+    display: flex;
+    gap: 1em;
+    margin-top: -300px;
+    margin-left: 18px;
+}
+.primevideobelowlogo{
+    position: relative;
+    cursor: pointer;
+    width: 220.762px;
+    height: auto;
+    margin-left:150px ;
+    margin-top: -110px;
+}
+.primevideobelowbtn{
+    width: 206.95px;
+    height: 60px;
+    background-color:rgba(255, 255, 255, 0.2)  ;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 525;
+    cursor: pointer;
+    line-height: 22px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: none;
+    border-radius: 8px;
+    color: rgb(255, 255, 255);
+    margin-left: 155px;
+    transition: 0.2s ease;
+}
+.primevideobelowbtn:hover{
+    transform: scale(1.0);
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 5, 13);
+}
+
+.primevideotexts11_12{
+    display: flex;
+    justify-content: center;
+    width: 250px;
+    height: 25px;
+    border-radius: 8px;
+    background-color: black;
+    z-index: 50;
+    cursor: pointer;
+}
+.primevideotext11{
+    font-size: 18px;
+    text-decoration: line-through;
+    color:rgba(255, 255, 255, 0.2) ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.primevideotext12{
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 500;
+    margin-left: 5px;
+    color: rgb(255, 255, 255);
+    margin-top: 9px;
+}
+.primevideobelowimg1{
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: -11px;
+    z-index: 1;
+    cursor: pointer;
+}
+.primevideocost1{
+    min-width: 210px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.2s ease;
+    margin-top: 0;
+    margin-left: 140px;
+    margin-right: 40px;
+}
+.primevideocost{
+    min-width: 210px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    transition: 0.2s ease;
+    margin-top: 0;
+}
+.primevideocost1:hover{
+    transform: scale(1.2);
+    z-index: 100;
+}
+.primevideocost:hover{
+    transform: scale(1.2);
+    z-index: 100;
+}
+#primevideobelowscroll{
+    padding: 30x 0px;
+    margin-top: -200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 500px;
+    gap: 1em;
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+.leftarrowtoslide4{
+    position: absolute;
+    z-index: 1000;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    left: 0;
+    border: none;
+    cursor: pointer;
+    margin-top: -70px;
+}
+.rightarrowtoslide4{
+    position: absolute;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    right: 0;
+    border: none;
+    cursor: pointer;
+    z-index: 1000;
+    margin-top: -70px;
+}
+.leftarrowtoslide5{
+    position: absolute;
+    z-index: 1000;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    left: 0;
+    border: none;
+    cursor: pointer;
+}
+.rightarrowtoslide5{
+    position: absolute;
+    font-size: 30px;
+    height: 100px;
+    width: 50px;
+    color: beige;
+    background: none;
+    cursor: pointer;
+    right: 0;
+    border: none;
+    cursor: pointer;
+    z-index: 1000;
+}
+.primevideotext13{
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin-top: 130px;
+    margin-left: 37px;
+}
+
+@media(max-width:600px){
+    body{
+        background-color: black;
+    }
+.primevideolist1{
+    display: none;
+}
+.primevideo_dropdown{
+    display: inline-block;
+    position: relative;
+    z-index: 1500;
+}
+.primevideo_btnMenu{
+    width: 100px;
+    height: 30px;
+    background:none;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+    margin-top: 2px;
+    width: 76px;
+}
+.changetowhite{
+    width: 75px;
+    height: 35px;
+    background-color: white;
+    border-radius: 8px;
+    color: black;
+    margin-left: 1px;
+
+}
+.primevideo_btnMenu:hover{
+    display: block;
+    width: 75px;
+    height: 35px;
+    background-color: white;
+    border-radius: 8px;
+    color: black;
+    margin-left: 1px;
+}
+.primevideotopright{
+    margin-top: -20px;
+}
+.primevideosearchimg{
+    margin-right: 5px;
+    margin-left: 50px;
+}
+.primevideo_content{
+    position: absolute;
+    display: none;
+    background-color: #0f171e;
+    border: 1px solid black;
+    margin-top: 10px;
+    /* margin-left: -19px; */
+    width: 130px;
+    border-radius: 8px;
+    border: none;
+    transform: scale(1.0);
+}
+.primevideo_content a{
+    display: block;
+    justify-content: center;
+    text-decoration: none;
+    padding: 15px 16px;
+    color: white;
+    font-size: 15px;
+    font-weight: 550;
+    font-family: Arial, Helvetica, sans-serif;
+    z-index: 1000;
+    cursor: pointer;
+    margin-top: 5px;
+}
+#Home:hover{
+    color: black;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    width: 80px;
+    margin-left: 10px;
+    border-radius: 8px;
+    height: 15px;
+}
+#Home{
+    color: white;
+    display: flex;
+    align-items: center;
+    width: 80px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 8px;
+    height: 15px;
+    background: linear-gradient(180deg,
+     rgba(255, 255, 255, 0.8) 0%, 
+     rgba(255, 255, 255, 0.05) 40%,
+     rgba(0, 0, 0, 0.2));
+     box-shadow: 0px -7px 10px rgba(174, 174, 174, 0.2);
+}
+.primevideo_dropdown:hover  .primevideo_content{
+    display: block;    
+    transition: 0.2s ease;
+    z-index: 1500;
+}
+
+a:hover{
+    transition: 0.2s ease;
+    color: black;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    width: 80px;
+    margin-left: 10px;
+    border-radius: 8px;
+    height: 15px;
+}
+.primevideoprime{
+    margin-top: 50px;
+    width: 40px;
+    height: auto;
+}
+.primevideobeastgames{
+    width: 230px;
+}
+.primevideotext1{
+    display: none;
+}
+
+.primevideo_textandicons{
+    display: none;
+}
+.primevideoimglogo{
+    margin-top: -20px;
+    margin-left: 50px;
+}
+.primevideosteal{
+    width: 670px;
+    height: auto;
+    margin-top: 50px;
+    mask-image: radial-gradient(circle at top,
+    black 100%,
+     transparent 100%);
+}
+.primevideo_10films{
+    width: 500px;
+}
+.primevideobelowlogo{
+    position: absolute;
+    width: 200px;
+    margin-left: 18px;
+    margin-top: -250px;
+}
+.primevideobelowbtn{
+    position: absolute;
+    margin-top: 250px;
+    margin-left: 32px;
+}
+.primevideocost1{
+    margin-left: 18px;
+    margin-top: 100px;
+}
+.primevideocost{
+    margin-top: -150px;
+    margin-top: 100px;
+}
+.primevideocost1:hover{
+    transform: scale(1.0);
+    z-index: 100;
+}
+.primevideocost:hover{
+    transform: scale(1.0);
+    z-index: 100;
+}
+.leftarrowtoslide4{
+    margin-top: 60px;
+}
+.rightarrowtoslide4{
+    margin-top: 60px;
+}
+}
